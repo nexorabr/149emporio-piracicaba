@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>149 Empório do Chocolate · sobremesas e chocolates em Piracicaba</title>
+<meta name="description" content="149 Empório do Chocolate: sobremesas, chocolates e café na Av. São João, 324, São Judas, Piracicaba. Pedidos pela DM do Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..500&family=Encode+Sans:wdth,wght@87.5,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#1B1F5E; --reboco:#F3F0EA; --cobalto:#2E35A8; --latao:#B8924A; --latao-claro:#E2C98F;
+  --etiqueta:#fff; --linha:rgba(27,31,94,.18);
+  --f-num:"Literata",Georgia,serif; --f-txt:"Encode Sans",system-ui,sans-serif; --f-cod:"JetBrains Mono",ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--reboco);color:var(--tinta);font-family:var(--f-txt);font-stretch:87.5%;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.cod{font-family:var(--f-cod);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* topo */
+.barra{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px var(--pad);border-bottom:1px solid var(--linha);background:var(--reboco);position:sticky;top:0;z-index:20}
+.marca{font-family:var(--f-num);font-weight:500;font-size:20px;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.marca b{font-weight:600;color:var(--cobalto)}
+.barra nav{display:flex;gap:26px}
+.barra nav a{text-decoration:none;font-family:var(--f-cod);font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.barra nav a:hover{opacity:1}
+.bt{display:inline-flex;align-items:center;gap:10px;background:var(--tinta);color:var(--reboco);text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border:0;transition:background .2s}
+.bt:hover{background:var(--cobalto)}
+.bt.claro{background:var(--reboco);color:var(--tinta)}
+.bt.claro:hover{background:#fff}
+
+/* hero: painel cobalto com o 149 em latão */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;height:min(calc(100vh - 64px),860px);min-height:620px}
+.painel{background:var(--cobalto);color:var(--reboco);position:relative;padding:clamp(28px,4vw,56px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.painel::before,.painel::after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f3e2b5,#8a6a2c);top:22px}
+.painel::before{left:22px}.painel::after{right:22px}
+.num{font-family:var(--f-num);font-weight:500;font-size:clamp(150px,21vw,330px);line-height:.82;letter-spacing:-.04em;font-variant-numeric:lining-nums;
+  background:linear-gradient(170deg,#f1dfae 0%,#c9a45d 34%,#8d6a2e 58%,#e3c789 78%,#a9833f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(6px 9px 0 rgba(10,12,50,.42));margin-left:-.04em}
+.painel .sub{font-family:var(--f-num);font-size:clamp(20px,2.1vw,28px);font-weight:400;letter-spacing:.14em;text-transform:uppercase;margin-top:18px;color:var(--latao-claro)}
+.painel h1{font-family:var(--f-txt);font-weight:500;font-size:clamp(19px,1.6vw,23px);line-height:1.4;max-width:30ch;margin-top:28px}
+.painel .acoes{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.painel .fixo{font-family:var(--f-cod);font-size:13px;letter-spacing:.04em;opacity:.85}
+.foto-hero{position:relative;overflow:hidden;background:#ddd}
+.foto-hero img{width:100%;height:100%;object-fit:cover;animation:entra 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes entra{from{transform:scale(1.07);opacity:.4}to{transform:none;opacity:1}}
+
+/* etiqueta de vitrine */
+.etq{background:var(--etiqueta);border:1px solid var(--tinta);padding:12px 14px 13px;position:relative}
+.etq .cod{display:flex;justify-content:space-between;border-bottom:1px solid var(--linha);padding-bottom:7px;margin-bottom:8px}
+.etq strong{display:block;font-family:var(--f-num);font-weight:500;font-size:21px;line-height:1.15}
+.etq span.d{display:block;font-size:14.5px;opacity:.78;margin-top:4px}
+.foto-hero .etq{position:absolute;left:24px;bottom:24px;max-width:290px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+
+/* cabeçalho de seção */
+.sec{padding:clamp(72px,10vw,130px) var(--pad)}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:end;margin-bottom:clamp(40px,6vw,72px)}
+.cab .n{font-family:var(--f-num);font-size:clamp(70px,9vw,128px);line-height:.8;font-weight:400;color:var(--cobalto);letter-spacing:-.03em}
+.cab h2{font-family:var(--f-num);font-weight:400;font-size:clamp(34px,4.4vw,60px);line-height:1.02;letter-spacing:-.02em;max-width:18ch}
+.cab p{grid-column:2;max-width:56ch;opacity:.85}
+
+/* a vitrine: prateleiras de vidro */
+.prat{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(18px,2.6vw,40px);position:relative;padding-bottom:30px;margin-bottom:60px}
+.prat::after{content:"";position:absolute;left:-12px;right:-12px;bottom:0;height:14px;
+  background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(190,205,215,.55) 45%,rgba(120,140,160,.35));border-top:1px solid rgba(255,255,255,.9);box-shadow:0 14px 24px -10px rgba(27,31,94,.28)}
+.item{display:flex;flex-direction:column;text-decoration:none;min-width:0}
+.item .f{aspect-ratio:4/5;overflow:hidden;background:#e6e2da}
+.item .f img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.item:hover .f img{transform:scale(1.04)}
+.item .etq{margin:-26px 14px 22px;z-index:2;transition:transform .25s}
+.item:hover .etq{transform:translateY(-4px)}
+.item .pedir{display:block;font-family:var(--f-cod);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--cobalto);margin-top:10px}
+.prat{align-items:end}
+.prat.dois{grid-template-columns:1.4fr 1fr}
+.prat.dois .item:first-child .f{aspect-ratio:16/11}
+.prat.dois .item:last-child .f{aspect-ratio:4/4.4}
+.prat.um{grid-template-columns:1fr}
+.prat.um .f{aspect-ratio:21/9}
+.prat.um .etq{position:absolute;left:clamp(20px,4vw,56px);bottom:60px;width:min(420px,80%);margin:0}
+.prat.um .item{position:relative}
+.prat:last-child{margin-bottom:0}
+
+/* o 149 em tudo */
+.tudo{background:var(--tinta);color:var(--reboco)}
+.tudo .cab .n{color:var(--latao)}
+.tudo .cab p{opacity:.8}
+.grade4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,28px)}
+.grade4 figure{display:flex;flex-direction:column}
+.grade4 .f{aspect-ratio:3/4;overflow:hidden}
+.grade4 img{width:100%;height:100%;object-fit:cover}
+.grade4 figcaption{border-top:1px solid rgba(243,240,234,.3);margin-top:14px;padding-top:10px;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.grade4 figcaption .cod{color:var(--latao-claro)}
+.frase{font-family:var(--f-num);font-weight:300;font-style:italic;font-size:clamp(26px,3.2vw,44px);line-height:1.2;max-width:26ch;margin-top:clamp(56px,8vw,100px)}
+
+/* salão */
+.salao{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,64px);align-items:start}
+.salao .txt{position:sticky;top:110px}
+.salao .txt p{max-width:44ch;margin-top:20px;font-size:18px}
+.salao .fotos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.salao .fotos img{width:100%;height:100%;object-fit:cover}
+.salao .fotos .alto{grid-row:span 2;aspect-ratio:9/15}
+.salao .fotos .q{aspect-ratio:4/5}
+.salao h2{font-family:var(--f-num);font-weight:400;font-size:clamp(34px,4.4vw,60px);line-height:1.02;letter-spacing:-.02em}
+.salao .n{font-family:var(--f-num);font-size:clamp(70px,9vw,128px);line-height:.8;color:var(--cobalto);display:block;margin-bottom:18px}
+
+/* como pedir */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,28px);counter-reset:p}
+.passos .etq{padding:20px 22px 24px}
+.passos .etq strong{font-size:25px;margin-top:6px}
+
+/* rodapé: etiqueta grande de endereço */
+.fim{background:var(--cobalto);color:var(--reboco);padding:clamp(72px,9vw,120px) var(--pad) 40px}
+.fim .grande{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,80px);align-items:end}
+.fim .num{font-size:clamp(120px,15vw,240px)}
+.endereco{background:var(--etiqueta);color:var(--tinta);border:1px solid var(--tinta);padding:22px 24px 26px}
+.endereco .cod{display:flex;justify-content:space-between;border-bottom:1px solid var(--linha);padding-bottom:9px;margin-bottom:14px}
+.endereco p{font-family:var(--f-num);font-size:clamp(24px,2.4vw,32px);line-height:1.2}
+.endereco dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:18px;font-size:15.5px}
+.endereco dt{font-family:var(--f-cod);font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.6;padding-top:3px}
+.endereco .bt{margin-top:22px}
+.rodape{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:80px;padding-top:18px;border-top:1px solid rgba(243,240,234,.3);font-family:var(--f-cod);font-size:12px;letter-spacing:.05em;opacity:.75}
+
+/* responsivo */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;height:auto;min-height:0}
+  .painel{min-height:0;gap:56px;padding-top:64px;padding-bottom:48px}
+  .foto-hero{aspect-ratio:4/4.4}
+  .prat{grid-template-columns:1fr 1fr}
+  .prat.tres-m .item:nth-child(3){display:flex;grid-column:span 2}
+  .prat.tres-m .item:nth-child(3) .f{aspect-ratio:16/10}
+  .prat.um .f{aspect-ratio:4/3}
+  .prat.um .etq{position:static;width:auto;margin:-26px 14px 22px}
+  .grade4{grid-template-columns:1fr 1fr}
+  .salao{grid-template-columns:1fr}
+  .salao .txt{position:static}
+  .fim .grande{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .barra nav{display:none}
+  .barra .bt{padding:10px 14px;font-size:14px}
+  .cab{grid-template-columns:1fr}
+  .cab p{grid-column:1}
+  .prat,.prat.dois{grid-template-columns:minmax(0,1fr)}
+  .prat.tres-m .item:nth-child(3){grid-column:auto}
+  .item .etq{margin:-22px 12px 26px}
+  .passos{grid-template-columns:1fr}
+  .salao .fotos{grid-template-columns:1fr 1fr}
+  .foto-hero .etq{left:14px;bottom:14px;right:14px;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#topo"><b>149</b> Empório do Chocolate</a>
+  <nav aria-label="Seções">
+    <a href="#vitrine">A vitrine</a>
+    <a href="#numero">O 149</a>
+    <a href="#salao">O salão</a>
+    <a href="#pedir">Como pedir</a>
+  </nav>
+  <a class="bt" href="https://ig.me/m/149ec" target="_blank" rel="noopener">Pedir pela DM</a>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="painel">
+    <div>
+      <div class="num" aria-hidden="true">149</div>
+      <div class="sub">Empório do Chocolate</div>
+    </div>
+    <div>
+      <h1>Sobremesas e chocolates na Av. São João, 324, em Piracicaba.</h1>
+      <div class="acoes">
+        <a class="bt claro" href="#vitrine">Ver a vitrine</a>
+        <span class="fixo">ou ligue (19) 2533-0340</span>
+      </div>
+    </div>
+  </div>
+  <div class="foto-hero">
+    <img src="img/hero.jpg" alt="Mil-folhas de morango com creme e açúcar de confeiteiro numa travessa de cristal">
+    <div class="etq">
+      <div class="cod"><span>149·01</span><span>vitrine</span></div>
+      <strong>Mil-folhas de morango</strong>
+      <span class="d">Massa folhada, creme e morango fresco.</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="vitrine">
+  <div class="cab">
+    <span class="n">01</span>
+    <h2>A vitrine, prateleira por prateleira</h2>
+    <p>Cada doce tem o seu código, igual às plaquinhas do balcão. Viu um que quer? Manda o código na DM que a gente responde por lá.</p>
+  </div>
+
+  <div class="prat tres-m">
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/bombas.jpg" alt="Bombas de chocolate com granulado numa bandeja de cristal" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·02</span><span>vitrine</span></div><strong>Bomba de chocolate</strong><span class="d">Cobertura de chocolate e granulado.</span><span class="pedir">Pedir na DM</span></div>
+    </a>
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/espetinhos.jpg" alt="Espetinhos de doces cobertos de chocolate" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·03</span><span>vitrine</span></div><strong>Espetinho no chocolate</strong><span class="d">Banhado e riscado de chocolate.</span><span class="pedir">Pedir na DM</span></div>
+    </a>
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/docinhos.jpg" style="object-position:40% 50%" alt="Fileira de brigadeiros e docinhos brancos em forminhas" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·04</span><span>docinhos</span></div><strong>Brigadeiros e docinhos</strong><span class="d">Em forminha, do jeito da vitrine.</span><span class="pedir">Pedir na DM</span></div>
+    </a>
+  </div>
+
+  <div class="prat dois">
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/cafe.jpg" style="object-position:50% 90%" alt="Cappuccino com biscoito de coração e um docinho de castanha" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·05</span><span>café</span></div><strong>Café com docinho</strong><span class="d">Pra sentar e ficar um pouco.</span><span class="pedir">Pedir na DM</span></div>
+    </a>
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/real-f1.jpg" alt="Presentes de Natal com fita verde e tag 149 sobremesas e chocolates" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·06</span><span>presente</span></div><strong>Pra presentear no Natal</strong><span class="d">Com fita e a tag da casa.</span><span class="pedir">Perguntar na DM</span></div>
+    </a>
+  </div>
+
+  <div class="prat um">
+    <a class="item" href="https://ig.me/m/149ec" target="_blank" rel="noopener">
+      <div class="f"><img src="img/real-f3.jpg" alt="Balcão da loja com vitrine de doces, bolos e o 149 em latão no painel azul" loading="lazy"></div>
+      <div class="etq"><div class="cod"><span>149·07</span><span>balcão</span></div><strong>Bolos, tortas e o que tiver no dia</strong><span class="d">A vitrine é maior que esta página: pergunta na DM o que tem hoje.</span><span class="pedir">Perguntar na DM</span></div>
+    </a>
+  </div>
+</section>
+
+<section class="sec tudo" id="numero">
+  <div class="cab">
+    <span class="n">02</span>
+    <h2>O 149 está em tudo</h2>
+    <p>Na placa azul da fachada, no balcão, na tag do presente e até no cacau em cima da espuma.</p>
+  </div>
+  <div class="grade4">
+    <figure><div class="f"><img src="img/real-f0.jpg" alt="Fachada à noite com a placa azul do 149" loading="lazy"></div><figcaption><span>A placa</span><span class="cod">fachada</span></figcaption></figure>
+    <figure><div class="f"><img src="img/balcao.jpg" alt="Numerais 149 em latão no painel azul do balcão" loading="lazy"></div><figcaption><span>O balcão</span><span class="cod">latão</span></figcaption></figure>
+    <figure><div class="f"><img src="img/xicara.jpg" alt="Xícara com o número 149 em cacau na espuma" loading="lazy"></div><figcaption><span>A xícara</span><span class="cod">cacau</span></figcaption></figure>
+    <figure><div class="f"><img src="img/real-f4.jpg" alt="Parede com o logo 149 Empório do Chocolate e a bicicleta com cesta" loading="lazy"></div><figcaption><span>A parede</span><span class="cod">salão</span></figcaption></figure>
+  </div>
+  <p class="frase">Um número de casa que virou nome de chocolateria.</p>
+</section>
+
+<section class="sec" id="salao">
+  <div class="salao">
+    <div class="txt">
+      <span class="n">03</span>
+      <h2>O salão</h2>
+      <p>Mesa de madeira perto da janela, um balanço pendurado no teto, a bicicleta de cesta encostada na parede e passarinhos pintados no mural. Dá pra levar pra casa ou ficar pro café.</p>
+    </div>
+    <div class="fotos">
+      <img class="alto" src="img/real-f8.jpg" alt="Mesa de madeira com cadeiras pretas e balanço junto à janela" loading="lazy">
+      <img class="q" src="img/real-f9.jpg" alt="Salão com mural de folhas e passarinhos e o balcão" loading="lazy">
+      <img class="q" src="img/real-f4b.jpg" alt="Bicicleta azul com cesta e bolos sob cúpula de vidro" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pedir" style="padding-top:0">
+  <div class="cab">
+    <span class="n">04</span>
+    <h2>Como pedir</h2>
+    <p>O pedido é pela DM do Instagram. Se preferir, liga no fixo.</p>
+  </div>
+  <div class="passos">
+    <div class="etq"><div class="cod"><span>passo 1</span><span>vitrine</span></div><strong>Escolhe o doce</strong><span class="d">Anota o código da etiqueta (149·02, 149·05...).</span></div>
+    <div class="etq"><div class="cod"><span>passo 2</span><span>@149ec</span></div><strong>Manda na DM</strong><span class="d">O código, a quantidade e pra quando você quer.</span></div>
+    <div class="etq"><div class="cod"><span>passo 3</span><span>conversa</span></div><strong>A gente combina</strong><span class="d">Valores e retirada a gente acerta por lá.</span></div>
+  </div>
+</section>
+</main>
+
+<footer class="fim">
+  <div class="grande">
+    <div>
+      <div class="num" aria-hidden="true">149</div>
+      <div class="sub" style="font-family:var(--f-num);letter-spacing:.14em;text-transform:uppercase;color:var(--latao-claro);font-size:22px;margin-top:14px">sobremesas &amp; chocolates</div>
+    </div>
+    <div class="endereco">
+      <div class="cod"><span>149·00</span><span>a casa</span></div>
+      <p>Av. São João, 324<br>São Judas · Piracicaba-SP</p>
+      <dl>
+        <dt>Fixo</dt><dd>(19) 2533-0340</dd>
+        <dt>Insta</dt><dd>@149ec</dd>
+      </dl>
+      <a class="bt" href="https://ig.me/m/149ec" target="_blank" rel="noopener">Pedir pela DM</a>
+    </div>
+  </div>
+  <div class="rodape"><span>149 Empório do Chocolate · Piracicaba</span><span>Primeira versão · amostra</span></div>
+</footer>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
